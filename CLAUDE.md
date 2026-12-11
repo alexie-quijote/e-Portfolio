@@ -1,6 +1,6 @@
 # Alexie Faith Quijote — HSS Senior Capstone ePortfolio (HSS 4985/6)
 
-Current stage: **midterm shell** — design, structure, working navigation and clearly labeled placeholders only. Do **not** invent real content (bio, hours, agencies, reflections). Every unfilled spot is a `.placeholder` box starting with "Placeholder:".
+Current stage: **final content** — the site now holds the user's final content from the design brief, page by page (Home done first). Use their wording exactly, fixing only typos. Do **not** invent content (bio, hours, agencies, reflections). Any spot the brief leaves empty or unfinished stays a `.placeholder` box starting with "Placeholder:".
 
 ## Tech rules
 - Plain HTML + ONE shared stylesheet (`style.css`) + at most ONE small script (`script.js`, mobile menu only). No frameworks, no npm, no build step.
@@ -40,7 +40,7 @@ Current stage: **midterm shell** — design, structure, working navigation and c
 - Must look good on a phone (~375px) and a laptop.
 
 ## Pending uploads
-- `assets/docs/resume.pdf` does not exist yet; `plan.html` already links to it. Don't remove the link.
+- `assets/docs/resume.pdf` is uploaded and `plan.html` links to it. Don't remove the link. Its typed-text version on `plan.html` is still a placeholder.
 
 ## Checks before finishing any change
 - Every nav link, previous/next link and site-map link points to a file that exists.

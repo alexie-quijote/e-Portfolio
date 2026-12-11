@@ -510,7 +510,7 @@ img { display: block; max-width: 100%; height: auto; }
 }
 .table-scroll table {
   width: 100%;
-  min-width: 52rem;
+  min-width: 56rem;
   border-collapse: collapse;
 }
 .table-scroll caption {
@@ -538,6 +538,26 @@ img { display: block; max-width: 100%; height: auto; }
 .table-scroll tfoot td { background: var(--paper-2); color: var(--wood); }
 .scroll-hint { font-size: 1rem; color: var(--muted); margin: 0 0 0.75rem; }
 
+/* Image gallery (fieldwork products) */
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(4.5rem, 5rem)); gap: 1rem; margin: 0 0 1.25rem; }
+.gallery img { width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; border: 1px solid var(--line); }
+.table-scroll td ul { margin: 0; padding-left: 1.1rem; }
+.table-scroll tbody + tbody { border-top: 2px solid var(--ink); }
+.table-scroll tbody td { height: auto; }
+
+/* Photo slideshow (CSS only: swipe, scroll, or use Prev/Next) */
+.slideshow { max-width: 24rem; }
+.slides {
+  display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth;
+  border: 1px solid var(--line); background: var(--paper-2);
+}
+.slide { flex: 0 0 100%; scroll-snap-align: start; margin: 0; padding: 0.75rem; }
+.slide img { width: 100%; height: 16rem; object-fit: cover; }
+.slide figcaption { font-size: 1rem; color: var(--muted); margin: 0.6rem 0 0.4rem; min-height: 3.2em; }
+.slide-nav { display: flex; justify-content: space-between; align-items: center; margin: 0; font-size: 1rem; }
+.slide-nav a { color: var(--wood); font-weight: 600; }
+@media (prefers-reduced-motion: reduce) { .slides { scroll-behavior: auto; } }
+
 /* ---------- Home page hero ---------- */
 .hero {
   display: grid;
@@ -561,6 +581,7 @@ img { display: block; max-width: 100%; height: auto; }
   color: var(--on-dark);
 }
 .hero .placeholder strong { color: var(--on-dark); }
+.hero-intro { margin: 0; color: var(--on-dark); font-size: 1rem; line-height: 1.6; }
 .photo-placeholder {
   width: min(100%, 15rem);
   aspect-ratio: 3 / 4;
@@ -705,3 +726,6 @@ img { display: block; max-width: 100%; height: auto; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+/* Audio player (podcast artifact) */
+audio { display: block; width: 100%; max-width: 28rem; margin: 0 0 1rem; }
